@@ -27,5 +27,5 @@ A full-stack e-commerce web platform designed to allow users to browse products,
 2. Start **Apache** and **MySQL** in your XAMPP/WAMP control panel.
 3. Open **phpMyAdmin** (`http://localhost/phpmyadmin`), create a new database named `ecommerce_db`, and import the `database.sql` file from the project folder.
 4. Update your database connection settings in `config.php` if necessary.
-5. Open your browser and navigate to `http://localhost/[your-repo-name]`.
+5. Open your browser and navigate to `http://localhost/[Rozzy]`.
 
